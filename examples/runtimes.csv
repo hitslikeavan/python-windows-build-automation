@@ -1,0 +1,8 @@
+Asset,Type,Scope,Arch,Version
+Lab-A,Interpreter,Machine,x64,3.13.12
+Lab-B,Interpreter,Machine,x64,3.13.18
+Lab-C,Launcher,User,x64,3.14.0
+Lab-D,Interpreter,User,x64,3.13.6
+Lab-E,Bundled,Machine,x64,3.12.9
+Lab-F,Interpreter,Machine,x64,3.14.0
+Lab-G,Interpreter,Machine,x86,3.13.12

@@ -1,0 +1,44 @@
+[
+  {
+    "Asset": "Lab-A",
+    "Component": "Interpreter",
+    "Version": "3.13.12",
+    "Decision": "Pilot candidate"
+  },
+  {
+    "Asset": "Lab-B",
+    "Component": "Interpreter",
+    "Version": "3.13.18",
+    "Decision": "Meets target"
+  },
+  {
+    "Asset": "Lab-C",
+    "Component": "Launcher",
+    "Version": "3.14.0",
+    "Decision": "Verify runtime"
+  },
+  {
+    "Asset": "Lab-D",
+    "Component": "Interpreter",
+    "Version": "3.13.6",
+    "Decision": "User context"
+  },
+  {
+    "Asset": "Lab-E",
+    "Component": "Bundled",
+    "Version": "3.12.9",
+    "Decision": "Vendor review"
+  },
+  {
+    "Asset": "Lab-F",
+    "Component": "Interpreter",
+    "Version": "3.14.0",
+    "Decision": "Compatibility hold"
+  },
+  {
+    "Asset": "Lab-G",
+    "Component": "Interpreter",
+    "Version": "3.13.12",
+    "Decision": "Architecture hold"
+  }
+]
